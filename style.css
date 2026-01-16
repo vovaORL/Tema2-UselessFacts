@@ -1,0 +1,88 @@
+/* Resetare de bază */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h1 { color: #2c3e50; margin-bottom: 5px; }
+
+/* Stilizare Imagine (Media Element) */
+.fact-icon {
+    width: 80px;
+    height: 80px;
+    margin: 15px 0;
+    animation: popIn 0.5s ease-out;
+}
+
+/* Stilizare Text Fact */
+blockquote {
+    font-size: 1.2rem;
+    color: #34495e;
+    font-style: italic;
+    background: #ecf0f1;
+    padding: 15px;
+    border-left: 5px solid #3498db;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+/* Stilizare Tabel */
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+}
+
+th, td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+.badge {
+    background-color: #2ecc71;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 10px;
+    font-size: 0.7rem;
+}
+
+/* Buton */
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 15px;
+}
+
+button:hover { background-color: #2980b9; }
+button:disabled { background-color: #bdc3c7; cursor: not-allowed; }
+
+.hidden { display: none; }
+.error { color: #e74c3c; margin-top: 10px; }
+
+@keyframes popIn {
+    0% { transform: scale(0); }
+    100% { transform: scale(1); }
+}

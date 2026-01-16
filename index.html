@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generator Fapte Inutile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Știai că...?</h1>
+            <p>Generator de fapte inutile (API 5)</p>
+        </header>
+
+        <main class="card">
+            <img src="https://cdn-icons-png.flaticon.com/512/4712/4712009.png" alt="Idea Icon" class="fact-icon">
+            
+            <div class="fact-content">
+                <blockquote id="fact-text">Apasă butonul pentru a afla ceva nou...</blockquote>
+            </div>
+
+            <div class="meta-info">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID Sursă</th>
+                            <th>Limbă</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td id="fact-id">-</td>
+                            <td id="fact-lang">EN</td>
+                            <td><span class="badge">Activ</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+
+        <div class="controls">
+            <button id="generate-btn">Generează Fapt Nou</button>
+        </div>
+
+        <div id="error-message" class="hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
